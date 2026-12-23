@@ -64,3 +64,7 @@ This is the minimal path. Before you run it for real, check the details below fo
 
 **Creator Job Failure Visibility: Observability**
 - **Creator Job Failure Visibility:** Capture on the server (`POST /v1/errors/capture`); scrub PII before sending. Flags (`/v1/flags`), metrics (`/v1/metrics`), and logs (`/v1/logs`) are separate modules that use the same key.
+
+## Further reading
+
+- [Node.js Backend API Feature Flags With 3 Keys for Nightly Rollout Reconstruction](docs/node-js-backend-api-feature-flags-with-3-keys-for-1yswqw.md)
